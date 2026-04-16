@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "composite": true,
+    "declaration": true
+  },
+  "references": [
+    { "path": "./packages/shared" },
+    { "path": "./apps/frontend" }
+  ],
+  "exclude": ["node_modules", "**/dist/**"]
+}
