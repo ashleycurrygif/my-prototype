@@ -7,6 +7,7 @@ import FormPage from "./pages/FormPage";
 import DetailPage from "./pages/DetailPage";
 import ComponentsPage from "./pages/ComponentsPage";
 import ContextSystemPage from "./pages/ContextSystemPage";
+import EfficiencyOverviewPage from "./pages/EfficiencyOverviewPage";
 import { Toaster } from "@/components/ui/sonner";
 
 function App() {
@@ -15,6 +16,10 @@ function App() {
       <Routes>
         <Route path="/" element={<Layout />}>
           <Route index element={<HomePage />} />
+          <Route
+            path="efficiency-overview"
+            element={<EfficiencyOverviewPage />}
+          />
           <Route path="dashboard" element={<DashboardPage />} />
           <Route path="data-table" element={<DataTablePage />} />
           <Route path="form" element={<FormPage />} />
